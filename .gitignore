@@ -1,0 +1,8 @@
+# Entornos virtuales
+venv/
+
+# Variables de entorno (Contraseñas y APIs secretas)
+.env
+
+# Archivos temporales de Python
+__pycache__/
